@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="简词卡隐私政策 - 完全离线的单词记忆应用，不收集任何个人信息">
+<title>简词卡 隐私政策</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+                 "HarmonyOS Sans SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    background: #f4f6f9;
+    color: #333a45;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    padding: 0 16px 64px;
+  }
+
+  .wrap { max-width: 760px; margin: 0 auto; }
+
+  /* 顶部 */
+  header {
+    padding: 56px 0 32px;
+    text-align: center;
+  }
+  .logo {
+    width: 56px; height: 56px;
+    margin: 0 auto 18px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #3b7bf6 0%, #2a5fd0 100%);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 20px rgba(59, 123, 246, .28);
+  }
+  .logo svg { width: 30px; height: 30px; }
+  h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1d24;
+    letter-spacing: .5px;
+  }
+  .meta {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #8b94a3;
+  }
+
+  /* 摘要卡片 */
+  .summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+  .summary div {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(26, 29, 36, .05);
+  }
+  .summary .num {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2a5fd0;
+    margin-bottom: 4px;
+  }
+  .summary .lbl {
+    font-size: 12px;
+    color: #8b94a3;
+  }
+
+  /* 正文卡片 */
+  article {
+    background: #fff;
+    border-radius: 18px;
+    padding: 32px 28px;
+    box-shadow: 0 4px 24px rgba(26, 29, 36, .06);
+  }
+
+  section { margin-bottom: 30px; }
+  section:last-child { margin-bottom: 0; }
+
+  h2 {
+    position: relative;
+    font-size: 17px;
+    font-weight: 600;
+    color: #1a1d24;
+    padding-left: 13px;
+    margin-bottom: 12px;
+  }
+  h2::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 3px;
+    width: 4px; height: 17px;
+    border-radius: 2px;
+    background: #2a5fd0;
+  }
+
+  p { font-size: 14.5px; color: #4a5261; margin-bottom: 10px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    margin: 8px 0 10px;
+    padding-left: 2px;
+  }
+  li {
+    position: relative;
+    font-size: 14.5px;
+    color: #4a5261;
+    padding-left: 18px;
+    margin-bottom: 8px;
+  }
+  li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 10px;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: #b9c2d0;
+  }
+
+  .highlight {
+    background: #eef4ff;
+    border-left: 3px solid #2a5fd0;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 14px;
+    color: #2a5fd0;
+  }
+
+  .placeholder {
+    background: #fff4e5;
+    color: #b26a00;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-style: normal;
+    font-size: 13.5px;
+  }
+
+  .contact {
+    background: #f7f9fc;
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 14px;
+  }
+  .contact p { margin-bottom: 6px; }
+
+  footer {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 12.5px;
+    color: #a2aab8;
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 0 12px 48px; }
+    header { padding: 40px 0 24px; }
+    h1 { font-size: 22px; }
+    article { padding: 24px 18px; border-radius: 16px; }
+    .summary { gap: 8px; }
+    .summary .num { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+      </svg>
+    </div>
+    <h1>简词卡 隐私政策</h1>
+    <p class="meta">生效日期：2026 年 12 月 1 日　·　最近更新：2026 年 12 月 1 日</p>
+  </header>
+
+  <div class="summary">
+    <div><span class="num">0</span><span class="lbl">申请权限</span></div>
+    <div><span class="num">0</span><span class="lbl">收集信息</span></div>
+    <div><span class="num">100%</span><span class="lbl">本地离线</span></div>
+  </div>
+
+  <article>
+
+    <section>
+      <h2>一、引言</h2>
+      <p>本隐私政策适用于「简词卡」（以下简称"本应用"），由刘兴阳开发并运营。</p>
+      <p>本人深知个人信息对您的重要性，并承诺保护您的隐私。本应用是一款<strong>完全离线运行</strong>的单词记忆工具，本人不收集、不存储、不传输您的任何个人信息。</p>
+      <div class="highlight">请您在使用本应用前仔细阅读本政策。您开始使用即表示您已理解并同意本政策的全部内容。</div>
+    </section>
+
+    <section>
+      <h2>二、信息收集</h2>
+      <p><strong>2.1 不收集个人信息</strong></p>
+      <p>本应用无需注册账号，不采集设备标识符（IMEI / OAID / SN 等），不获取位置信息，不读取通讯录、相册、短信、通话记录等任何个人数据。</p>
+      <p><strong>2.2 仅本地保存的学习数据</strong></p>
+      <p>您在应用内产生的学习记录、复习进度、自定义词书以及应用锁密码（以<strong>加盐哈希</strong>形式存储，不可逆），全部保存在您设备上的应用沙箱内，不会上传至任何服务器。</p>
+      <p><strong>2.3 不具备联网能力</strong></p>
+      <p>本应用未申请网络权限，不具备任何联网能力，从技术层面杜绝了数据外传的可能性。</p>
+    </section>
+
+    <section>
+      <h2>三、权限使用说明</h2>
+      <p>本应用<strong>不申请任何系统权限</strong>，包括但不限于：</p>
+      <ul>
+        <li>网络与位置权限</li>
+        <li>相机、麦克风、相册权限</li>
+        <li>通讯录、日历、短信、通话权限</li>
+        <li>外部存储读写权限</li>
+        <li>蓝牙、设备信息读取权限</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>四、第三方服务</h2>
+      <p>本应用未集成任何第三方 SDK、统计分析工具、广告平台或消息推送服务，不进行任何形式的数据埋点、用户画像或行为追踪。</p>
+    </section>
+
+    <section>
+      <h2>五、数据的存储、保留与删除</h2>
+      <p><strong>5.1 存储位置</strong>：所有数据存储于您设备本地的应用沙箱数据库内。</p>
+      <p><strong>5.2 保留期限</strong>：数据在您卸载应用前持续保留；本人无法访问、也无法留存您的任何数据。</p>
+      <p><strong>5.3 删除方式</strong>：</p>
+      <ul>
+        <li>删除单本词书：进入「词库管理」→ 选择对应词书 → 删除</li>
+        <li>清除全部数据：卸载本应用，系统将自动清除应用沙箱内的全部数据</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>六、未成年人保护</h2>
+      <p>本应用不收集任何个人信息，不包含社交、支付、广告等功能，未成年人可在监护人指导下放心使用。若您是未成年人的监护人，对本应用有任何疑问，可通过下方方式与本人联系。</p>
+    </section>
+
+    <section>
+      <h2>七、您的权利</h2>
+      <p>由于本人无法访问您的任何数据，您对本应用内数据的查询、修改与删除，均可直接在应用内完成，或通过卸载应用一次性清除。您无需向本人提交任何申请。</p>
+    </section>
+
+    <section>
+      <h2>八、本政策的更新</h2>
+      <p>如本政策发生重大变更，本人将在新版本发布时通过应用内提示或版本更新说明告知您。更新后的政策自发布之日起生效，您继续使用本应用即表示接受更新后的内容。</p>
+    </section>
+
+    <section>
+      <h2>九、联系方式</h2>
+      <div class="contact">
+        <p>开发者：刘兴阳</p>
+        <p>联系邮箱：3196643772@qq.com</p>
+        <p style="margin-bottom:0;color:#8b94a3;font-size:13px;">本人将在收到您的问题后 15 个工作日内予以答复。</p>
+      </div>
+    </section>
+
+  </article>
+
+  <footer>© 2026 简词卡 · 本应用完全离线运行，不收集任何个人信息</footer>
+
+</div>
+</body>
+</html>
